@@ -1,0 +1,262 @@
+
+/* ================================
+   GLOBAL STYLING
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #e8f5e9, #f1f8e9, #e0f2f1);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #263b2d;
+    min-height: 100vh;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+    background: linear-gradient(90deg, #14532d, #198754) !important;
+    padding: 16px 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: #ffffff !important;
+}
+
+.navbar-brand:hover {
+    color: #d1fae5 !important;
+}
+
+
+/* ================================
+   MAIN CONTAINER
+================================ */
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    max-width: 1050px;
+    margin: 35px auto !important;
+    padding: 35px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(22, 101, 52, 0.12);
+}
+
+
+/* ================================
+   MAIN HEADING
+================================ */
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    color: #198754 !important;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+
+
+/* ================================
+   FORM LABELS
+================================ */
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: 650;
+    color: #245c38;
+    margin-bottom: 9px;
+}
+
+
+/* ================================
+   INPUT FIELDS
+================================ */
+
+.form-control {
+    height: 48px;
+    border: 1.5px solid #d5e6d9;
+    border-radius: 10px;
+    background-color: #f9fdf9;
+    padding: 10px 14px;
+    font-size: 15px;
+    color: #263b2d;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #198754;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.12);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: #9aafa0;
+    font-size: 14px;
+}
+
+
+/* ================================
+   FORM SPACING
+================================ */
+
+.row {
+    row-gap: 18px;
+}
+
+
+/* ================================
+   SUBMIT BUTTON
+================================ */
+
+.btn-primary {
+    background: linear-gradient(135deg, #198754, #146c43);
+    border: none;
+    border-radius: 12px;
+    padding: 13px 35px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    box-shadow: 0 5px 15px rgba(25, 135, 84, 0.25);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #146c43, #0f5132);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(25, 135, 84, 0.35);
+}
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
+
+/* ================================
+   RECOMMENDATION RESULT CARD
+================================ */
+
+.card {
+    margin: 35px auto 10px;
+    width: 100% !important;
+    max-width: 420px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 18px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #14532d, #198754) !important;
+    color: #ffffff;
+    box-shadow: 0 8px 25px rgba(20, 83, 45, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-img-top {
+    width: 75px !important;
+    height: 75px !important;
+    object-fit: contain;
+    margin: 10px;
+}
+
+.card-body {
+    padding: 12px;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #d1fae5;
+}
+
+.card-text {
+    font-size: 23px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 0;
+    text-transform: capitalize;
+}
+
+
+/* ================================
+   WARNING MESSAGE
+================================ */
+
+.warning {
+    color: #dc3545;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .container {
+        margin: 20px 12px !important;
+        padding: 25px 18px;
+        width: auto;
+    }
+
+    h1 {
+        font-size: 25px;
+        margin-bottom: 25px;
+    }
+
+    .navbar {
+        padding: 13px 15px;
+    }
+
+    .navbar-brand {
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .btn-primary {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .card-img-top {
+        width: 55px !important;
+        height: 55px !important;
+    }
+
+    .card-title {
+        font-size: 14px;
+    }
+
+    .card-text {
+        font-size: 20px;
+    }
+}
